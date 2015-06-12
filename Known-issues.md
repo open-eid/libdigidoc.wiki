@@ -1,1 +1,2 @@
 - validation of DDOC 1.0-1.2 documents that were created with older version of DigiDoc3 Client (with only DDOC 1.0 format support) fails on Ubuntu and OSX due to incompatibility with OpenSSL base library openssl_1.0.1f. The problem does not occur with older openssl libraries and on Windows platforms. (IB-3997)
+- the library does not return error when validating a DDOC document in case of which the DataFile content type attribute is set as "EMBEDDED_BASE64" but the content is actually in original format (not in base64). (IB-3094)
