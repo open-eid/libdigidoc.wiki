@@ -1,1 +1,1 @@
-- validation of documents in DDOC 1.0-1.2 format fails on Ubuntu and OSX due to incompatibility in OpenSSL base library openssl_1.0.1f-1ubuntu2.8. The problem does not occur with older openssl_1.0.1f and Windows platforms. (IB-3997)
+- validation of DDOC 1.0-1.2 documents signed in client with DDOC 1.0 format capability fails on Ubuntu and OSX due to incompatibility in OpenSSL base library openssl_1.0.1f. The problem does not occur with older openssllibraries and Windows platforms. (IB-3997)
