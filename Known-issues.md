@@ -1,1 +1,1 @@
-- validation of DDOC 1.0-1.2 documents signed in client with DDOC 1.0 format capability fails on Ubuntu and OSX due to incompatibility in OpenSSL base library openssl_1.0.1f. The problem does not occur with older openssllibraries and Windows platforms. (IB-3997)
+- validation of DDOC 1.0-1.2 documents that were created with older version of DigiDoc3 Client (with only DDOC 1.0 format support) fails on Ubuntu and OSX due to incompatibility with OpenSSL base library openssl_1.0.1f. The problem does not occur with older openssl libraries and on Windows platforms. (IB-3997)
