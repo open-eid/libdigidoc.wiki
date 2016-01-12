@@ -1,7 +1,7 @@
 In order to add support for ESTEID-SK 2015 certification chain in CDigiDoc (also known as Libdigidoc) library, the changes described below have to be made.
 
-1. Copy the ESTEID-SK 2015 certificate file to a location that is referenced by `CA_CERT_PATH` configuration parameter in the **digidoc.ini** configuration file. For example, set the file name as `ESTEID-SK 2015.crt`.
-1. Change the **digidoc.ini** configuration file:
+1. Copy the ESTEID-SK 2015 certificate file to a location that is referenced by `CA_CERT_PATH` configuration parameter in the **digidoc.ini** configuration file. For example, set the file name as `ESTEID-SK 2015.crt`
+1. Change the **digidoc.ini** configuration file, set the `CA_CERT_<x>` parameter value according to the certificate's file name specified in the previoius point:
 
 ```
 CA_CERTS = <add +1 if adding a ESTEID-SK 2015 CA to the ones already registered>
