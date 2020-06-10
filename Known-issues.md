@@ -1,2 +1,0 @@
-- the library does not return error when validating a DDOC document in case of which the DataFile content type attribute is set as "EMBEDDED_BASE64" but the content is actually in original format (not in base64). (IB-3094)
-- the library returns "valid" validation result when validating DDOC document that doesn't have xmlns="http://www.sk.ee/DigiDoc/v1.3.0#" attribute in DataFile element (different from JDigiDoc library's behaviour). (INC150515)
